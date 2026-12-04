@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 20:47:48",
+  "updated_at": "2026-12-05 03:21:02",
   "data": [
     {
       "date": "2016-01-26",
@@ -52703,11 +52703,31 @@
     },
     {
       "date": "2026-12-03",
-      "eindex": 21.67,
+      "eindex": 18.17,
       "fear_threshold": 10.17,
       "greed_threshold": 65.37,
       "turnover_rate": 0.018227,
       "turnover_pct": 30.83,
+      "margin_ratio": 0.024238,
+      "margin_pct": 4.17,
+      "margin_sh": 11173.08,
+      "margin_sz": 10479.66,
+      "limitup_count": 0,
+      "limitdown_count": 0,
+      "limitup_ratio": 0,
+      "limitup_pct": 0,
+      "cje_amount": 16282.7,
+      "cje_pct": 21.67,
+      "return_rate": 0,
+      "return_pct": 0
+    },
+    {
+      "date": "2026-12-04",
+      "eindex": 51.67,
+      "fear_threshold": 10.17,
+      "greed_threshold": 65.37,
+      "turnover_rate": 0.023115,
+      "turnover_pct": 65.0,
       "margin_ratio": 0,
       "margin_pct": 0,
       "margin_sh": 0,
@@ -52716,8 +52736,8 @@
       "limitdown_count": 0,
       "limitup_ratio": 0,
       "limitup_pct": 0,
-      "cje_amount": 16282.7,
-      "cje_pct": 21.67,
+      "cje_amount": 20232.61,
+      "cje_pct": 51.67,
       "return_rate": 0,
       "return_pct": 0
     }
