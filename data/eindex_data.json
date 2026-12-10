@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 10:41:49",
+  "updated_at": "2026-12-10 09:02:24",
   "data": [
     {
       "date": "2016-01-26",
@@ -52778,6 +52778,26 @@
       "limitup_pct": 0,
       "cje_amount": 7059.16,
       "cje_pct": 0.83,
+      "return_rate": 0,
+      "return_pct": 0
+    },
+    {
+      "date": "2026-12-09",
+      "eindex": 8.33,
+      "fear_threshold": 10.0,
+      "greed_threshold": 65.37,
+      "turnover_rate": 0.017215,
+      "turnover_pct": 22.5,
+      "margin_ratio": 0,
+      "margin_pct": 0,
+      "margin_sh": 0,
+      "margin_sz": 0,
+      "limitup_count": 0,
+      "limitdown_count": 0,
+      "limitup_ratio": 0,
+      "limitup_pct": 0,
+      "cje_amount": 14218.22,
+      "cje_pct": 8.33,
       "return_rate": 0,
       "return_pct": 0
     }
