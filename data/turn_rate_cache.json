@@ -13263,5 +13263,10 @@
     "sh_amount": 5205.2846,
     "sz_amount": 6140.8272,
     "turnover_rate": 0.01320754
+  },
+  "2026-12-29": {
+    "sh_amount": 5281.6781,
+    "sz_amount": 6363.9232,
+    "turnover_rate": 0.01299779
   }
 }
